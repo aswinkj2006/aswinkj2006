@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Aswin K J 👋
+# Hey, I'm Aswin K J
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=AIML+Undergraduate+%40+SNSCT%2C+Coimbatore;Building+Practical+Tools+%26+End-to-End+AI+Systems;Multi-Hackathon+Winner+%E2%80%A2+%23OpenToWork" alt="Typing SVG" />
@@ -25,11 +25,11 @@
 
 ## About Me
 
-- 🎓 **3rd-year B.Tech AIML** student at **SNS College of Technology, Coimbatore** (`CGPA: 9.24/10`, Department 1st Rank)
-- 🛠️ I build tools for my own daily workflows and small real-world problems, then open-source them on GitHub so anyone can use them
-- 💼 Previously **AIML/DA Intern @ LabMentix EdTech** (TensorFlow, EfficientNetB0, MLflow, Streamlit) and **Full Stack Web Intern @ Pantech Organization**
-- 🏆 Multi-hackathon winner (**1st Place, Hack Hive 2025**, **Codexia**, **CodeSprint**, **2x SPARK Robotics**) and **200+ DSA** problems solved on LeetCode
-- 🚀 **#OpenToWork** — actively looking for **AI/ML Engineering** and **Full-Stack** internships or entry-level opportunities
+- **3rd-year B.Tech AIML** student at **SNS College of Technology, Coimbatore** (`CGPA: 9.24/10`, Department 1st Rank)
+- I build tools for my own daily workflows and small real-world problems, then open-source them on GitHub so anyone can use them
+- Previously **AIML/DA Intern @ LabMentix EdTech** (TensorFlow, EfficientNetB0, MLflow, Streamlit) and **Full Stack Web Intern @ Pantech Organization**
+- Multi-hackathon winner (**1st Place, Hack Hive 2025**, **Codexia**, **CodeSprint**, **2x SPARK Robotics**) and **200+ DSA** problems solved on LeetCode
+- **#OpenToWork** — actively looking for **AI/ML Engineering** and **Full-Stack** internships or entry-level opportunities
 
 ---
 
